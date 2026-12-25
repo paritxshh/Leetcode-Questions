@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0628-maximum-product-of-three-numbers](https://github.com/paritxshh/Leetcode-Questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0650-2-keys-keyboard](https://github.com/paritxshh/Leetcode-Questions/tree/master/0650-2-keys-keyboard) |
 | [0670-maximum-swap](https://github.com/paritxshh/Leetcode-Questions/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/paritxshh/Leetcode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/paritxshh/Leetcode-Questions/tree/master/0679-24-game) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/paritxshh/Leetcode-Questions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/paritxshh/Leetcode-Questions/tree/master/0788-rotated-digits) |
@@ -1444,6 +1445,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0386-lexicographical-numbers](https://github.com/paritxshh/Leetcode-Questions/tree/master/0386-lexicographical-numbers) |
 | [0417-pacific-atlantic-water-flow](https://github.com/paritxshh/Leetcode-Questions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/paritxshh/Leetcode-Questions/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/paritxshh/Leetcode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/paritxshh/Leetcode-Questions/tree/master/0684-redundant-connection) |
 | [0794-swim-in-rising-water](https://github.com/paritxshh/Leetcode-Questions/tree/master/0794-swim-in-rising-water) |
 | [0854-making-a-large-island](https://github.com/paritxshh/Leetcode-Questions/tree/master/0854-making-a-large-island) |
@@ -1879,6 +1881,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0407-trapping-rain-water-ii](https://github.com/paritxshh/Leetcode-Questions/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/paritxshh/Leetcode-Questions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/paritxshh/Leetcode-Questions/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/paritxshh/Leetcode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/paritxshh/Leetcode-Questions/tree/master/0684-redundant-connection) |
 | [0787-sliding-puzzle](https://github.com/paritxshh/Leetcode-Questions/tree/master/0787-sliding-puzzle) |
 | [0794-swim-in-rising-water](https://github.com/paritxshh/Leetcode-Questions/tree/master/0794-swim-in-rising-water) |
@@ -2181,6 +2184,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0371-sum-of-two-integers](https://github.com/paritxshh/Leetcode-Questions/tree/master/0371-sum-of-two-integers) |
 | [0401-binary-watch](https://github.com/paritxshh/Leetcode-Questions/tree/master/0401-binary-watch) |
 | [0476-number-complement](https://github.com/paritxshh/Leetcode-Questions/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/paritxshh/Leetcode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/paritxshh/Leetcode-Questions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0756-pyramid-transition-matrix](https://github.com/paritxshh/Leetcode-Questions/tree/master/0756-pyramid-transition-matrix) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/paritxshh/Leetcode-Questions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
